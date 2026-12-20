@@ -15,6 +15,7 @@ const columns = [
     links: [
       { label: 'Services', href: '/services' },
       { label: 'How it works', href: '/how-it-works' },
+      { label: 'Safety', href: '/safety' },
       { label: 'For professionals', href: '/professionals' },
       { label: 'Early access', href: '/early-access' },
       { label: 'About', href: '/about' },
@@ -41,7 +42,7 @@ export default function Footer() {
             <Link href="/" aria-label="RoundU home">
               <Wordmark className="text-[1.3rem]" />
             </Link>
-            <p className="mt-4 leading-[1.5]">Verified home services, at your door in minutes.</p>
+            <p className="mt-4 leading-[1.5]">Verified home services. Launching in Coimbatore in 2027.</p>
             <a href="mailto:admin@roundu.in" className="mt-2 inline-block text-ink hover:underline">
               admin@roundu.in
             </a>

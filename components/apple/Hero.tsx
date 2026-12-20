@@ -47,7 +47,7 @@ export default function Hero() {
           {...rise(0.18)}
           className="mx-auto mt-6 max-w-[620px] text-[19px] leading-[1.45] text-muted sm:text-[24px] sm:leading-[1.4]"
         >
-          Verified local professionals, fast. Priced before you book, tracked to your door.
+          Verified local professionals, priced before you book and tracked to your door. Bookings open in 2027. Join the waitlist to hear first.
         </motion.p>
         <motion.div {...rise(0.28)} className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
           <Link

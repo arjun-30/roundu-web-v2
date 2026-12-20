@@ -2,18 +2,9 @@
 
 import { useRef } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Car, ChevronLeft, ChevronRight, Droplets, Sparkles, SprayCan, User, WashingMachine, Wind, Zap } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { services } from '@/lib/services';
 
-const services = [
-  { icon: Droplets, name: 'Plumber', line: 'Leaks, taps, drains and fittings.' },
-  { icon: Zap, name: 'Electrician', line: 'Wiring, switches, fans and lights.' },
-  { icon: Wind, name: 'AC repair', line: 'Service, gas top-up and cleaning.' },
-  { icon: SprayCan, name: 'Cleaning', line: 'Deep and regular home cleaning.' },
-  { icon: WashingMachine, name: 'Washing machine', line: 'Repairs and drum cleaning.' },
-  { icon: Car, name: 'Car wash', line: 'At your doorstep, inside and out.' },
-  { icon: User, name: 'Acting drivers', line: 'A verified driver for your car.' },
-  { icon: Sparkles, name: 'Expert services', line: 'For jobs that need a specialist.' },
-];
 
 /** Horizontal rail of service cards with paddle buttons, like apple.com "Explore the lineup". */
 export default function ServicesRail() {

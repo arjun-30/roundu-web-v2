@@ -12,13 +12,13 @@ const sans = Inter({
 
 export const metadata: Metadata = {
   title: 'RoundU. Trusted hands at your door.',
-  description: 'Book verified home service providers, fast. Electricians, plumbers, cleaners, mechanics and 5+ more services at your doorstep. Join the waitlist.',
+  description: 'Verified home services, launching in Coimbatore in 2027. Plumbers, electricians, AC repair, cleaning and more. Join the waitlist.',
   keywords: ['home services', 'on demand', 'electrician', 'plumber', 'india', 'handyman', 'booking app'],
   authors: [{ name: 'RoundU' }],
   metadataBase: new URL('https://roundu.in'),
   openGraph: {
     title: 'RoundU. Trusted hands at your door.',
-    description: 'Book verified home services, fast. Join the waitlist.',
+    description: 'Verified home services, launching in Coimbatore in 2027. Join the waitlist.',
     url: 'https://roundu.in',
     siteName: 'RoundU',
     locale: 'en_IN',

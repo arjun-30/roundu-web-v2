@@ -19,9 +19,9 @@ const promises = [
 
 const faqs = [
   { q: 'How fast can someone arrive?', a: 'Fast. We match you with a nearby professional as soon as you book, and you can follow them to your door on a live map.' },
-  { q: 'When do I pay?', a: 'Only after the job is done. The price is shown before you confirm.' },
+  { q: 'When do I pay?', a: 'Only after the job is done. Nothing is charged when you book. If the pro finds more work on site, they quote it and you approve or decline before they start.' },
   { q: 'How are professionals checked?', a: 'Identity is verified through DigiLocker and every pro is onboarded in person.' },
-  { q: 'Where is RoundU available?', a: 'We open first in Coimbatore.' },
+  { q: 'Where is RoundU available?', a: 'Nowhere yet. We open in Coimbatore in 2027. Join the waitlist and we will tell you the day bookings open.' },
 ];
 
 export default function HowItWorksPage() {

@@ -2,62 +2,59 @@ import LegalPage from '@/components/LegalPage';
 
 export const metadata = {
     title: 'Refund Policy · RoundU',
-    description: 'Our transparent refund and cancellation policy.',
+    description: 'Cancellations, refunds and our rework guarantee.',
 };
 
 export default function RefundPage() {
     return (
-        <LegalPage title="Refund Policy" updated="April 2026">
+        <LegalPage title="Refund Policy" updated="December 2026">
             <p>
-                We believe in fair, transparent refunds for everyone. Our policy is
-                inspired by IRCTC's time-based slabs: the earlier you cancel, the more
-                you get back.
+                You pay only after the job is done, so most of the time there is nothing
+                to refund. This page explains cancellations, rework and refunds.
+            </p>
+            <p>
+                RoundU is not taking bookings yet. We launch in Coimbatore in 2027, and
+                this policy applies from then.
             </p>
 
             <h2>Customer Cancellation</h2>
-            <p>If you cancel a booking, you'll receive a refund based on how much time is left before the scheduled service:</p>
-            <ul>
-                <li><strong>More than 48 hours before:</strong> 100% refund, full amount returned to original payment method</li>
-                <li><strong>24-48 hours before:</strong> 75% refund</li>
-                <li><strong>12-24 hours before:</strong> 50% refund</li>
-                <li><strong>6-12 hours before:</strong> 25% refund</li>
-                <li><strong>3-6 hours before:</strong> 10% refund (token amount)</li>
-                <li><strong>Less than 3 hours before:</strong> No refund</li>
-            </ul>
             <p>
-                Refunds are processed instantly via Stripe and typically reflect in your
-                account within 5-7 business days.
+                Nothing is charged when you book. You can cancel any booking before the
+                job starts, at no cost.
             </p>
 
             <h2>Provider Cancellation</h2>
             <p>
-                If a provider cancels an accepted booking after confirming, customers
-                receive an <strong>80% refund</strong> regardless of timing. The remaining
-                20% is retained by RoundU as a processing fee, and the provider pays an
-                equivalent penalty.
+                If a provider cancels an accepted booking, you are charged nothing and we
+                offer to find you another provider straight away. The provider pays a
+                penalty to RoundU.
             </p>
             <p>
                 Providers who cancel 3 or more bookings are automatically suspended
-                pending admin review.
+                pending review.
             </p>
 
-            <h2>Service Quality Issues</h2>
+            <h2>Extra Work Found On Site</h2>
             <p>
-                If a service is incomplete, of poor quality, or significantly different
-                from what was agreed:
+                If the provider finds more work than you booked, they must send you a
+                quote in the app before starting it. You can approve or decline. You never
+                pay for work you did not approve.
             </p>
+
+            <h2>Rework Guarantee</h2>
+            <p>If a job is not done properly:</p>
             <ul>
-                <li>Report it within <strong>24 hours</strong> via the in-app help section</li>
-                <li>Provide photos and a description of the issue</li>
-                <li>Our team reviews within 48 hours</li>
-                <li>Eligible refunds are processed within 5 business days</li>
+                <li>Report it within <strong>7 days</strong> from the booking in the app</li>
+                <li>Add photos and a short description of the problem</li>
+                <li>We review it within 48 hours</li>
+                <li>We send the same or another provider to fix it at no extra cost</li>
+                <li>If it cannot be fixed, you get a full refund for that job within 5 business days</li>
             </ul>
 
             <h2>Wallet Cashback</h2>
             <p>
-                Cashback credited to your in-app wallet from previous bookings is{' '}
-                <strong>non-refundable</strong> as cash. It can only be used for future
-                bookings on the platform.
+                Cashback credited to your in-app wallet is <strong>non-refundable</strong>{' '}
+                as cash. It can only be used for future bookings.
             </p>
 
             <h2>Subscription Cancellations</h2>
@@ -72,17 +69,16 @@ export default function RefundPage() {
 
             <h2>Failed Payments</h2>
             <p>
-                If a payment fails (network issue, insufficient funds, declined card),
-                the booking is automatically cancelled at no cost. You can retry with a
-                different payment method.
+                If a payment after the job fails, you can retry with a different payment
+                method. The job stays marked as unpaid until it goes through.
             </p>
 
-            <h2>How to Request a Refund</h2>
+            <h2>How to Request a Refund or Rework</h2>
             <ol style={{ listStyleType: 'decimal', paddingLeft: '1.5rem', marginBottom: '1rem' }}>
                 <li>Open the RoundU app</li>
                 <li>Go to <strong>My Bookings</strong> and select the booking</li>
-                <li>Tap <strong>Cancel</strong> or <strong>Report an issue</strong></li>
-                <li>Follow the on-screen instructions</li>
+                <li>Tap <strong>Report an issue</strong></li>
+                <li>Follow the on-screen steps</li>
             </ol>
 
             <h2>Contact</h2>

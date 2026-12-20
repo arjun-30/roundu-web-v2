@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function TermsPage() {
     return (
-        <LegalPage title="Terms of Service" updated="April 2026">
+        <LegalPage title="Terms of Service" updated="December 2026">
             <p>
                 Welcome to RoundU. By using our website (roundu.in) and mobile application
                 (collectively, the "Platform"), you agree to these Terms of Service. Please
@@ -18,8 +18,10 @@ export default function TermsPage() {
             <p>
                 RoundU is a hyperlocal home services marketplace operated by RoundU
                 Technologies Private Limited, headquartered in Vellore, Tamil Nadu, India.
-                We connect customers with verified independent service providers across
-                100+ home and vehicle service categories.
+                We will connect customers with verified independent service providers for
+                plumbing, electrical work, AC repair, cleaning, washing machine repair, car
+                wash, acting drivers and expert services. RoundU is not yet taking
+                bookings; we launch in Coimbatore in 2027.
             </p>
 
             <h2>2. Eligibility</h2>
@@ -44,42 +46,45 @@ export default function TermsPage() {
                 formed between you and the provider, with RoundU acting as the facilitator.
             </p>
 
-            <h3>4.1 Quotes and Payments</h3>
+            <h3>4.1 Prices and Payments</h3>
             <p>
-                Providers may quote a price after assessing the work in person. You can
-                approve or decline the quote. Payments are processed securely through
-                Stripe and held until the service is completed. RoundU charges a platform
-                fee of 18% on every completed booking.
+                You see the price for the job before you book. Nothing is charged when
+                you book. You pay through the app only after the job is done. If the
+                provider finds extra work on site, they must quote it in the app first;
+                you can approve or decline it, and no extra work starts without your
+                approval. RoundU charges providers a platform fee of 18% on every
+                completed booking.
             </p>
-
-              <p className="text-bg/70 leading-relaxed">
-                Customers earn upto 5% cashback on every paid booking, automatically credited
-                to their RoundU Wallet. Credits are non-transferable and cannot be
-                converted to cash.
-              </p>
+            <p>
+                Customers earn up to 5% cashback on every paid booking, automatically
+                credited to their RoundU Wallet. Credits are non-transferable and cannot
+                be converted to cash.
+            </p>
 
             <h2>5. Cancellation Policy</h2>
             <p>
-                We follow a transparent IRCTC-style cancellation policy:
+                Because nothing is charged at booking, you can cancel a booking at any
+                time before the job starts at no cost.
             </p>
-            <ul>
-                <li><strong>More than 48 hours before service:</strong> 100% refund</li>
-                <li><strong>24-48 hours before:</strong> 75% refund</li>
-                <li><strong>12-24 hours before:</strong> 50% refund</li>
-                <li><strong>6-12 hours before:</strong> 25% refund</li>
-                <li><strong>3-6 hours before:</strong> 10% refund</li>
-                <li><strong>Less than 3 hours:</strong> No refund</li>
-            </ul>
             <p>
-                If a provider cancels an accepted booking, 80% of the amount is refunded
-                to the customer and the provider pays a penalty.
+                If a provider cancels an accepted booking, you are charged nothing and we
+                offer to find you another provider. The provider pays a penalty, and
+                providers who cancel 3 or more bookings are suspended pending review.
+            </p>
+
+            <h3>5.1 Rework Guarantee</h3>
+            <p>
+                If a job is not done properly, report it in the app within 7 days with
+                photos. We will send the same or another provider to fix it at no extra
+                cost. If it cannot be fixed, you get a full refund for that job. See
+                the <a href="/refund">Refund Policy</a> and <a href="/safety">Safety</a> page.
             </p>
 
             <h2>6. Provider Verification</h2>
             <p>
                 All providers undergo identity verification through DigiLocker (Aadhaar
-                and PAN). However, RoundU does not guarantee the quality of work
-                performed. You are responsible for assessing each provider through their
+                and PAN) and are onboarded in person. Apart from the Rework Guarantee in
+                section 5.1, RoundU does not guarantee the quality of work performed. You are responsible for assessing each provider through their
                 ratings, reviews, video profile, and portfolio before booking.
             </p>
 

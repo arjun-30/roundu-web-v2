@@ -8,12 +8,10 @@ import { fixitCss, type TradeKey } from './FixItScene';
 const TradeScene3D = dynamic(() => import('./TradeScene3D'), { ssr: false });
 
 export const trades: { key: TradeKey; name: string; job: string; pro: string; time: string; issue?: string }[] = [
-  { key: 'plumbing', name: 'Plumbing', job: 'Fixing a leaking tap', pro: 'Karthik', time: '12 min', issue: 'Tap leaking' },
-  { key: 'electrical', name: 'Electrical', job: 'Replacing a light fitting', pro: 'Suresh', time: '9 min', issue: 'Light not working' },
+  { key: 'plumbing', name: 'Plumber', job: 'Fixing a leaking tap', pro: 'Karthik', time: '12 min', issue: 'Tap leaking' },
+  { key: 'electrical', name: 'Electrician', job: 'Replacing a light fitting', pro: 'Suresh', time: '9 min', issue: 'Light not working' },
   { key: 'cleaning', name: 'Cleaning', job: 'Cleaning the windows', pro: 'Priya', time: '14 min', issue: 'Windows dirty' },
-  { key: 'painting', name: 'Painting', job: 'Repainting a wall', pro: 'Arun', time: '11 min', issue: 'Wall faded' },
-  { key: 'ac', name: 'AC service', job: 'Servicing the AC', pro: 'Manoj', time: '13 min', issue: 'AC not cooling' },
-  { key: 'carpentry', name: 'Carpentry', job: 'Mounting a wall shelf', pro: 'Ravi', time: '10 min', issue: 'Shelf loose' },
+  { key: 'ac', name: 'AC repair', job: 'Servicing the AC', pro: 'Manoj', time: '13 min', issue: 'AC not cooling' },
 ];
 
 const CYCLE_MS = 6000;

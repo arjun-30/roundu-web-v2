@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 const values = [
-  { title: 'Fast', body: 'A professional matched in minutes, not a day of phone calls.' },
+  { title: 'Fast', body: 'A nearby professional matched quickly, not after a day of phone calls.' },
   { title: 'Trusted', body: 'Every pro is verified before their first job.' },
   { title: 'Fair', body: 'Clear prices for you, a fair share for them.' },
 ];
