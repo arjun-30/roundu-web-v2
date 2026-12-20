@@ -1,7 +1,7 @@
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import Reveal from '@/components/Reveal';
-import { CyclingScene } from '@/components/fixit/TradeExplorer';
+import ProDayPhone from '@/components/apple/ProDayPhone';
 import { CtaBand, PageHeader, PrimaryLink } from '@/components/ui';
 
 export const metadata = {
@@ -48,8 +48,8 @@ export default function ProfessionalsPage() {
             <PrimaryLink href="/early-access?role=provider">Apply now</PrimaryLink>
           </Reveal>
         </div>
-        <Reveal delay={0.1} className="pb-8 lg:col-span-6 lg:col-start-7">
-          <CyclingScene />
+        <Reveal delay={0.1} className="flex justify-center lg:col-span-6 lg:col-start-7">
+          <ProDayPhone className="w-[78%] max-w-[340px]" />
         </Reveal>
       </section>
 

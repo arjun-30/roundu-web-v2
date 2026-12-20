@@ -53,7 +53,7 @@ em { font-style: italic; }
 .card { background: #fff; border: 2px solid var(--line); border-radius: 26px; }
 .chip { border-radius: 14px; padding: 12px 0; text-align: center; font-size: 19px; }
 .avatar { display: grid; place-items: center; border-radius: 50%; background: var(--paper); color: var(--navy); font-family: 'Fraunces', serif; }
-.badge { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; padding: 10px 20px; font-size: 20px; font-weight: 500; }
+.badge { display: inline-flex; align-items: center; gap: 10px; border-radius: 14px; padding: 10px 20px; font-size: 20px; font-weight: 500; }
 svg.ic { width: 1em; height: 1em; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Animation primitives (CSS only, so frames can be seeked) ---------- */
@@ -89,7 +89,7 @@ svg.ic { width: 1em; height: 1em; stroke: currentColor; fill: none; stroke-width
   <div style="position:absolute;left:80px;top:96px;right:80px">
     <div style="display:flex;align-items:center;gap:22px"><span class="eyebrow">Home services</span><span style="width:60px;height:2px;background:var(--line)"></span><span class="eyebrow">Coimbatore</span></div>
     <h1 class="serif" style="margin-top:56px;font-size:118px;line-height:0.98;color:var(--navy)">Leaking tap<br/>at 8&nbsp;pm?</h1>
-    <p style="margin-top:36px;font-size:34px;line-height:1.4;color:var(--muted);max-width:460px">A verified plumber from your neighbourhood, at your door <span style="color:var(--ink)">in about fifteen minutes.</span></p>
+    <p style="margin-top:36px;font-size:34px;line-height:1.4;color:var(--muted);max-width:460px">A verified plumber from your neighbourhood, at your door <span style="color:var(--ink)">fast.</span></p>
   </div>
 
   <!-- Match card -->
@@ -198,13 +198,13 @@ svg.ic { width: 1em; height: 1em; stroke: currentColor; fill: none; stroke-width
 
 <!-- ============ 05 · STORY · Problem to doorstep (10s) ============ -->
 <section class="ad story" id="story-doorstep">
-  <!-- Beat 1: the problem (0 – 2.4s) -->
+  <!-- Beat 1: the problem (0 to 2.4s) -->
   <div class="a" style="position:absolute;left:90px;right:90px;top:620px;animation:inout 2.4s 0s both var(--ease)">
     <div class="eyebrow">Tuesday · 8:04 pm</div>
     <h1 class="serif" style="margin-top:40px;font-size:150px;line-height:0.96;color:var(--navy)">The kitchen tap <em style="color:var(--ink)">gives up.</em></h1>
   </div>
 
-  <!-- Beat 2–3: phone with request → match (2.3 – 7.6s) -->
+  <!-- Beat 2 to 3: phone with request > match (2.3 to 7.6s) -->
   <div class="a" style="position:absolute;inset:0;animation:fadeinout 5.3s 2.3s both linear">
     <div class="a" style="position:absolute;left:90px;right:90px;top:270px;animation:inout 2.6s 2.4s both var(--ease)">
       <div class="eyebrow">Step one</div>
@@ -255,19 +255,18 @@ svg.ic { width: 1em; height: 1em; stroke: currentColor; fill: none; stroke-width
     </div>
   </div>
 
-  <!-- Beat 4: arrival (7.5 – 9.6s) -->
+  <!-- Beat 4: arrival (7.5 to 9.6s) -->
   <div class="a" style="position:absolute;inset:0;background:var(--navy);animation:fadeinout 2.2s 7.5s both linear" >
     <div class="on-dark" style="position:absolute;left:90px;right:90px;top:640px;color:var(--paper)">
-      <div class="eyebrow" style="color:rgba(246,243,238,0.6)">8:19 pm</div>
-      <h1 class="serif" style="margin-top:40px;font-size:150px;line-height:0.96">Fifteen minutes later, <em style="color:var(--amber-lt)">he's at your door.</em></h1>
+            <h1 class="serif" style="margin-top:40px;font-size:150px;line-height:0.96">Soon after, <em style="color:var(--amber-lt)">he's at your door.</em></h1>
     </div>
   </div>
 
-  <!-- End card (9.4s →) -->
+  <!-- End card (9.4s >) -->
   <div class="a" style="position:absolute;inset:0;background:var(--paper);animation:fadein .5s 9.4s both linear">
     <div class="a" style="position:absolute;left:90px;right:90px;top:560px;animation:in .9s 9.5s both var(--ease)">
       <div class="wordmark" style="font-size:96px">round<i>U</i></div>
-      <h2 class="serif" style="margin-top:56px;font-size:104px;line-height:1;color:var(--navy)">Trusted hands at your door, <em style="color:var(--ink)">within fifteen minutes.</em></h2>
+      <h2 class="serif" style="margin-top:56px;font-size:104px;line-height:1;color:var(--navy)">Trusted hands at your door, <em style="color:var(--ink)">fast.</em></h2>
       <div class="cta" style="margin-top:72px;height:110px;font-size:36px;padding:0 54px">Reserve early access <svg class="ic" style="font-size:36px"><use href="#arrow"/></svg></div>
       <div style="margin-top:34px;font-size:28px;color:var(--muted)">Coimbatore · roundu.in</div>
     </div>

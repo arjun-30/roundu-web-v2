@@ -6,11 +6,11 @@ import { Environment, Lightformer, RoundedBox } from '@react-three/drei';
 import * as THREE from 'three';
 import type { TradeKey } from './FixItScene';
 
-/* ─────────────────────────────────────────────────────────────────────────────
+/*
    Realistic 3D repair scenes, one per trade. Every scene runs the same 6s loop
    as the job card: the work happens over the first 55%, then it's fixed.
    Lighting is a soft studio + window setup so chrome, glass and paint read real.
-   ───────────────────────────────────────────────────────────────────────────── */
+ */
 
 const CYCLE = 6;
 const WORK = 0.55;
@@ -32,7 +32,7 @@ function useCycle() {
   };
 }
 
-/* ── Procedural textures ─────────────────────────────────────────────────── */
+/* Procedural textures */
 
 function canvasTexture(size: number, draw: (ctx: CanvasRenderingContext2D, s: number) => void, repeat = 1, color = true) {
   const c = document.createElement('canvas');
@@ -138,7 +138,7 @@ function useStone() {
   );
 }
 
-/* ── Shared set pieces ───────────────────────────────────────────────────── */
+/* Shared set pieces */
 
 function Room({ wall = true }: { wall?: boolean }) {
   const plaster = usePlaster();
@@ -198,7 +198,7 @@ function Plant({ position, scale = 1 }: { position: [number, number, number]; sc
 const chrome = { color: '#F2F2F2', metalness: 1, roughness: 0.1 } as const;
 const steel = { color: '#C9CCCF', metalness: 1, roughness: 0.32 } as const;
 
-/* ── Plumbing: a dripping tap gets tightened ─────────────────────────────── */
+/* Plumbing: a dripping tap gets tightened */
 
 function Plumbing() {
   const stone = useStone();
@@ -348,7 +348,7 @@ function Plumbing() {
   );
 }
 
-/* ── Electrical: a filament bulb is screwed in and lights the room ───────── */
+/* Electrical: a filament bulb is screwed in and lights the room */
 
 function Electrical() {
   const cycle = useCycle();
@@ -457,7 +457,7 @@ function Electrical() {
   );
 }
 
-/* ── Column-sweep helper: paint roller / squeegee passes ─────────────────── */
+/* Column-sweep helper: paint roller / squeegee passes */
 
 function sweep(p: number, cols: number, down: boolean) {
   const span = p * cols;
@@ -473,7 +473,7 @@ function sweep(p: number, cols: number, down: boolean) {
   return { col, x: (col + 0.5) / cols, y, touching: true };
 }
 
-/* ── Cleaning: a squeegee pulls the grime off a window ───────────────────── */
+/* Cleaning: a squeegee pulls the grime off a window */
 
 function Cleaning() {
   const cycle = useCycle();
@@ -680,7 +680,7 @@ function Cleaning() {
   );
 }
 
-/* ── Painting: a roller lays a fresh coat on the wall ────────────────────── */
+/* Painting: a roller lays a fresh coat on the wall */
 
 function Painting() {
   const cycle = useCycle();
@@ -829,7 +829,7 @@ function Painting() {
   );
 }
 
-/* ── AC: filter cleaned, panel closed, cool air flows ────────────────────── */
+/* AC: filter cleaned, panel closed, cool air flows */
 
 function AirCon() {
   const cycle = useCycle();
@@ -949,7 +949,7 @@ function AirCon() {
   );
 }
 
-/* ── Carpentry: a drill sets the bracket and the shelf levels out ────────── */
+/* Carpentry: a drill sets the bracket and the shelf levels out */
 
 function Carpentry() {
   const cycle = useCycle();
@@ -1074,11 +1074,11 @@ function Carpentry() {
   );
 }
 
-/* ── Camera + stage ──────────────────────────────────────────────────────── */
+/* Camera + stage */
 
 const shots: Record<TradeKey, { pos: [number, number, number]; target: [number, number, number] }> = {
   plumbing: { pos: [0.55, 1.5, 1.45], target: [0, 1.15, 0.2] },
-  electrical: { pos: [0.55, 1.75, 2.5], target: [0, 1.65, 0.5] },
+  electrical: { pos: [0.55, 1.7, 3.2], target: [0, 1.6, 0.5] },
   cleaning: { pos: [0.65, 1.55, 3.3], target: [0, 1.5, 0] },
   painting: { pos: [1.2, 1.35, 4.2], target: [0, 1.25, 0.2] },
   ac: { pos: [0.8, 1.85, 2.6], target: [0, 1.95, 0.3] },

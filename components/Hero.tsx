@@ -31,7 +31,7 @@ export default function Hero() {
         <NeighbourhoodScene onReady={() => setReady(true)} />
       </div>
 
-      {/* Readability scrims — fade the scene into the page behind the copy */}
+      {/* Readability scrims, fade the scene into the page behind the copy */}
       <div className="pointer-events-none absolute inset-0 hidden lg:block bg-[linear-gradient(90deg,rgba(246,243,238,0.9)_0%,rgba(246,243,238,0.86)_34%,rgba(246,243,238,0.6)_46%,rgba(246,243,238,0)_64%)]" />
       <div className="pointer-events-none absolute inset-x-0 top-[60%] h-24 lg:hidden bg-gradient-to-b from-paper to-transparent" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 lg:h-56 bg-gradient-to-t from-paper via-paper/70 to-transparent" />
@@ -39,14 +39,14 @@ export default function Hero() {
       <div className="relative z-10 mx-auto flex h-full max-w-[1280px] flex-col px-6 pt-[118px] lg:px-10 lg:pt-0 lg:justify-center pointer-events-none">
         <div className="max-w-[40rem] pointer-events-auto">
           <motion.p {...rise(0)} className="eyebrow mb-8 lg:mb-10">
-            Coimbatore · Launching 2026
+            Coimbatore · Launching 2027
           </motion.p>
 
           <motion.h1
             {...rise(0.08)}
             className="font-serif text-navy-700 text-[2.5rem] leading-[1.04] sm:text-[3.4rem] lg:text-[4.1rem] lg:leading-[1.02]"
           >
-            Trusted hands at your door, <em className="text-navy-300">within fifteen minutes.</em>
+            Trusted hands at your door, <em className="text-navy-300">fast.</em>
           </motion.h1>
 
           <motion.p {...rise(0.18)} className="mt-6 lg:mt-8 max-w-[31rem] text-base sm:text-lg leading-relaxed text-muted">

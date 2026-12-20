@@ -3,23 +3,24 @@
 @tailwind utilities;
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   RoundU — editorial palette
+   RoundU, editorial palette
    Warm paper, deep navy ink, burnt amber used sparingly as an accent.
    ═══════════════════════════════════════════════════════════════════════════ */
 
 :root {
-  --paper: #F6F3EE;
-  --sand: #EDE7DD;
-  --line: #DCD4C7;
-  --ink: #0E1B2C;
+  --paper: #F5F5F7;
+  --sand: #E8E8ED;
+  --line: #D2D2D7;
+  --ink: #0B1526;
   --navy: #152E4B;
-  --muted: #5B6472;
+  --muted: #6E6E73;
   --accent: #E8690A;
   --jet: #0B0B0D;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 html {
+  font-synthesis: none;
   /* keep the scrollbar's space reserved so locking scroll (splash, mobile menu) doesn't shift the page */
   scrollbar-gutter: stable;
   scroll-behavior: smooth;
@@ -29,8 +30,9 @@ html {
 }
 
 body {
-  font-family: var(--font-sans), system-ui, sans-serif;
-  background-color: var(--paper);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-sans), system-ui, sans-serif;
+  letter-spacing: -0.011em;
+  background-color: #fff;
   color: var(--ink);
   overflow-x: hidden;
   
@@ -46,7 +48,7 @@ body {
    ═══════════════════════════════════════════════════════════════════════════ */
 .font-serif,
 .font-display {
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--font-sans), system-ui, sans-serif;
   font-weight: 600;
   letter-spacing: -0.035em;
 }
@@ -74,7 +76,7 @@ body {
   background: var(--jet);
   color: #fff;
   font-weight: 500;
-  border-radius: 999px;
+  border-radius: 14px;
   transition: background-color 0.3s var(--ease);
 }
 
@@ -170,39 +172,40 @@ body {
 /* Emphasis in headings is carried by colour, not italics. */
 em { font-style: normal; }
 
-/* Rich emerald CTA with a light sweep — used for "Join waitlist" */
-.btn-shine {
+/* Solid green CTA, used for "Join waitlist" */
+.btn-green {
   position: relative;
   isolation: isolate;
   overflow: hidden;
   color: #0E2238;
-  background: linear-gradient(135deg, #9BE06A 0%, #7ACF4E 50%, #62B83A 100%);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    inset 0 -2px 6px rgba(40, 90, 20, 0.22),
-    0 8px 20px -12px rgba(70, 140, 40, 0.5);
-  transition: box-shadow 0.4s var(--ease), filter 0.4s var(--ease), transform 0.4s var(--ease);
+  background: #7ACF4E;
+  transition: background-color 0.3s var(--ease);
 }
-.btn-shine::after {
+.btn-green:hover { background: #6CC041; }
+/* A soft band of light that crosses the button every few seconds */
+.btn-green::after {
   content: '';
   position: absolute;
-  inset: 0;
+  inset: -20% auto -20% 0;
+  width: 45%;
   z-index: -1;
-  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.45) 50%, transparent 70%);
-  transform: translateX(-120%);
-  animation: btn-shine-sweep 3.2s var(--ease) infinite;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.55) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: translateX(-130%) skewX(-18deg);
+  animation: btn-green-shine 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
 }
-.btn-shine:hover {
-  filter: brightness(1.06);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.5),
-    inset 0 -2px 6px rgba(40, 90, 20, 0.22),
-    0 12px 26px -12px rgba(70, 140, 40, 0.6);
-}
-@keyframes btn-shine-sweep {
-  0%, 55% { transform: translateX(-120%); }
-  85%, 100% { transform: translateX(120%); }
+.btn-green:hover::after { animation-duration: 1.4s; }
+@keyframes btn-green-shine {
+  0%, 60% { transform: translateX(-130%) skewX(-18deg); }
+  100% { transform: translateX(330%) skewX(-18deg); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .btn-shine::after { animation: none; }
+  .btn-green::after { animation: none; opacity: 0; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

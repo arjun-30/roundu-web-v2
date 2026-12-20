@@ -24,7 +24,7 @@ export default function PrivacyPage() {
             <ul>
                 <li><strong>Account info:</strong> Phone number, name, email address, profile photo</li>
                 <li><strong>Address info:</strong> Service location for bookings</li>
-                <li><strong>Payment info:</strong> Processed securely by Stripe — we never store your card details</li>
+                <li><strong>Payment info:</strong> Processed securely by Stripe. We never store your card details</li>
                 <li><strong>Identity (providers only):</strong> Aadhaar and PAN verified through DigiLocker</li>
                 <li><strong>Communications:</strong> Reviews, ratings, support messages</li>
             </ul>
@@ -67,7 +67,7 @@ export default function PrivacyPage() {
             <h2>4. Data Sharing</h2>
             <p>We share your information only with:</p>
             <ul>
-                <li><strong>Service providers</strong> you book — limited to your name, phone, and service address</li>
+                <li><strong>Service providers</strong> you book, limited to your name, phone, and service address</li>
                 <li><strong>Payment processors</strong> like Stripe to process transactions</li>
                 <li><strong>Communication providers</strong> like MSG91 (for OTP) and ElevenLabs (for AI voice calls)</li>
                 <li><strong>Legal authorities</strong> when required by Indian law</li>

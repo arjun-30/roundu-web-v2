@@ -17,8 +17,8 @@ Geo for all ads: Coimbatore. The landing page for customer ads is `roundu.in/#wa
 ---
 
 ### 1 · Leaking tap at 8 pm
-- **Primary text:** The tap always gives up after the plumber's gone home. RoundU matches you with a verified plumber from your own neighbourhood, at your door in about fifteen minutes. Launching in Coimbatore. Reserve early access.
-- **Headline:** A verified plumber in 15 minutes
+- **Primary text:** The tap always gives up after the plumber's gone home. RoundU matches you with a verified plumber from your own neighbourhood, at your door fast. Launching in Coimbatore. Reserve early access.
+- **Headline:** A verified plumber, fast
 - **Description:** Upfront prices. Pay after the job.
 - **CTA button:** Sign up
 
@@ -41,8 +41,8 @@ Geo for all ads: Coimbatore. The landing page for customer ads is `roundu.in/#wa
 - **CTA button:** Apply now
 
 ### 5 · Problem to doorstep (video)
-- **Primary text:** 8:04 pm, the kitchen tap gives up. 8:19 pm, a verified plumber is at the door. That's RoundU. 🔧
-- **Headline:** Trusted hands within 15 minutes
+- **Primary text:** 8:04 pm, the kitchen tap gives up. Soon after, a verified plumber is at the door. That's RoundU.
+- **Headline:** Trusted hands at your door, fast
 - **CTA button:** Sign up
 
 ### 6 · Watch them arrive (video)

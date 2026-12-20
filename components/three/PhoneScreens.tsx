@@ -81,7 +81,7 @@ function MatchScreen() {
               KR
             </div>
           </div>
-          <span className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1 text-[10px] text-paper backdrop-blur">
+          <span className="absolute right-3 top-3 flex items-center gap-1 rounded-lg bg-white/15 px-2.5 py-1 text-[10px] text-paper backdrop-blur">
             ▶ 30s intro
           </span>
         </div>
@@ -173,7 +173,7 @@ function TrackScreen() {
 
 export const screens = [RequestScreen, MatchScreen, TrackScreen];
 
-/* Real screenshots from the RoundU app (Ask → Match → Arrive), under a phone status bar. */
+/* Real screenshots from the RoundU app (Ask > Match > Arrive), under a phone status bar. */
 function appShot(src: string, alt: string) {
   function AppShot() {
     return (

@@ -6,10 +6,10 @@ import { Environment, Html, Lightformer, SoftShadows } from '@react-three/drei';
 import { RoundedBoxGeometry } from 'three-stdlib';
 import * as THREE from 'three';
 
-/* ─────────────────────────────────────────────────────────────────────────────
+/*
    A clay-model neighbourhood. One professional drives the streets to "your
    home"; the route draws in amber behind them and a live card follows along.
-   ───────────────────────────────────────────────────────────────────────────── */
+ */
 
 const PAPER = '#F6F3EE';
 const CLAY = '#F3EFE8';
@@ -207,7 +207,7 @@ function Home() {
         </mesh>
       </group>
       <Html position={[0, 2.75, 0]} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
-        <div className="whitespace-nowrap rounded-full bg-navy-700 px-3 py-1 text-[11px] font-medium text-paper shadow-lg">
+        <div className="whitespace-nowrap rounded-lg bg-navy-700 px-3 py-1 text-[11px] font-medium text-paper shadow-lg">
           Your home
         </div>
       </Html>
@@ -307,7 +307,7 @@ function Rig() {
   const pointer = useRef({ x: 0, y: 0 });
 
   // On desktop the canvas spans the full width, but the composition should sit where it did when
-  // the canvas started 22% in — so push the view right by half that, and the left fills with city.
+  // the canvas started 22% in, so push the view right by half that, and the left fills with city.
   useLayoutEffect(() => {
     const cam = camera as THREE.PerspectiveCamera;
     if (!portrait && size.width >= 1024) {

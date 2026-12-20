@@ -18,7 +18,7 @@ const promises = [
 ];
 
 const faqs = [
-  { q: 'How fast can someone arrive?', a: 'We aim to match you with a nearby professional within fifteen minutes of booking.' },
+  { q: 'How fast can someone arrive?', a: 'Fast. We match you with a nearby professional as soon as you book, and you can follow them to your door on a live map.' },
   { q: 'When do I pay?', a: 'Only after the job is done. The price is shown before you confirm.' },
   { q: 'How are professionals checked?', a: 'Identity is verified through DigiLocker and every pro is onboarded in person.' },
   { q: 'Where is RoundU available?', a: 'We open first in Coimbatore.' },
@@ -32,7 +32,7 @@ export default function HowItWorksPage() {
         label="How it works"
         title={
           <>
-            Three steps. <em className="text-navy-300">About fifteen minutes.</em>
+            Three steps. <em className="text-navy-300">Done fast.</em>
           </>
         }
         lead="Scroll to walk through a booking."

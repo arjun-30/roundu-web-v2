@@ -38,7 +38,7 @@ export default function Nav() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => setScrolled(window.scrollY > 8);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -50,107 +50,92 @@ export default function Nav() {
     document.body.style.overflow = open ? 'hidden' : '';
   }, [open]);
 
+  // Apple-style global nav: thin, translucent, hairline once you scroll.
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-4">
-      {/* floating navy pill; tightens a little once you scroll */}
-      <motion.nav
-        initial={false}
-        animate={{ maxWidth: scrolled ? 1040 : 1240 }}
-        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        className={`relative mx-auto flex h-[60px] items-center justify-between rounded-full bg-navy-900/95 pl-5 pr-2 ring-1 ring-white/10 backdrop-blur-xl backdrop-saturate-150 transition-shadow duration-500 ${
-          scrolled || open ? 'shadow-[0_18px_40px_-18px_rgba(21,46,75,0.6)]' : 'shadow-[0_10px_30px_-20px_rgba(21,46,75,0.45)]'
-        }`}
-      >
+    <header
+      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow] duration-500 ${
+        open
+          ? 'bg-white'
+          : scrolled
+            ? 'bg-white/75 shadow-[inset_0_-1px_0_rgba(0,0,0,0.08)] backdrop-blur-xl backdrop-saturate-[1.8]'
+            : 'bg-white/0'
+      }`}
+    >
+      <nav className="mx-auto flex h-[52px] max-w-[1080px] items-center justify-between px-6">
         <Link href="/" aria-label="RoundU home" className="shrink-0">
-          <Wordmark tone="light" className="text-[1.45rem]" />
+          <Wordmark className="text-[1.3rem]" />
         </Link>
 
-        <div className="hidden items-center gap-0.5 md:flex">
+        <div className="hidden items-center gap-8 md:flex">
           {links.map((l) => {
             const active = pathname === l.href;
             return (
               <Link
                 key={l.href}
                 href={l.href}
-                className={`relative rounded-full px-4 py-2 text-[0.875rem] transition-colors duration-300 ${
-                  active ? 'text-white' : 'text-white/65 hover:text-white'
-                }`}
+                aria-current={active ? 'page' : undefined}
+                className={`text-[14px] transition-colors duration-300 ${active ? 'text-ink' : 'text-ink/60 hover:text-ink'}`}
               >
-                {active && (
-                  <motion.span
-                    layoutId="nav-active"
-                    className="absolute inset-0 -z-10 rounded-full bg-white/[0.12]"
-                    transition={{ type: 'spring', stiffness: 400, damping: 34 }}
-                  />
-                )}
                 {l.label}
               </Link>
             );
           })}
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-2">
           <Link
             href="/early-access"
-            className="group inline-flex h-11 items-center gap-2 btn-shine rounded-full pl-5 pr-2 text-[0.875rem] font-semibold"
+            className="inline-flex h-8 items-center rounded-[8px] btn-green px-3.5 text-[13px] font-medium"
           >
             Join waitlist
-            <span className="grid h-7 w-7 place-items-center rounded-full bg-navy-900 text-white transition-transform duration-300 group-hover:translate-x-0.5">
-              <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M3 8h10M9 4l4 4-4 4" />
-              </svg>
-            </span>
           </Link>
           <button
             type="button"
             onClick={() => setOpen((o) => !o)}
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
-            className="grid h-11 w-11 place-items-center rounded-full bg-white/10 md:hidden"
+            className="grid h-10 w-10 place-items-center md:hidden"
           >
-            <span className="relative block h-3 w-[18px]">
+            <span className="relative block h-[9px] w-[17px]">
               <motion.span
-                animate={open ? { rotate: 45, y: 5 } : { rotate: 0, y: 0 }}
-                className="absolute left-0 top-0 h-[1.5px] w-full bg-white"
+                animate={open ? { rotate: 45, y: 4 } : { rotate: 0, y: 0 }}
+                transition={{ duration: 0.35, ease: [0.32, 0.72, 0, 1] }}
+                className="absolute left-0 top-0 h-[1.5px] w-full rounded bg-ink"
               />
               <motion.span
-                animate={open ? { rotate: -45, y: -5 } : { rotate: 0, y: 0 }}
-                className="absolute bottom-0 left-0 h-[1.5px] w-full bg-white"
+                animate={open ? { rotate: -45, y: -4 } : { rotate: 0, y: 0 }}
+                transition={{ duration: 0.35, ease: [0.32, 0.72, 0, 1] }}
+                className="absolute bottom-0 left-0 h-[1.5px] w-full rounded bg-ink"
               />
             </span>
           </button>
         </div>
-      </motion.nav>
+      </nav>
 
+      {/* Mobile: full-height white sheet, big links that settle in one by one */}
       <AnimatePresence>
         {open && (
           <motion.div
-            initial={{ opacity: 0, y: -10, scale: 0.98 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -10, scale: 0.98 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="mx-auto mt-2 max-h-[calc(100svh-88px)] overflow-y-auto rounded-[28px] bg-navy-900/95 p-3 ring-1 ring-white/10 shadow-[0_18px_40px_-18px_rgba(21,46,75,0.6)] backdrop-blur-xl md:hidden"
+            initial={{ height: 0 }}
+            animate={{ height: 'calc(100svh - 52px)' }}
+            exit={{ height: 0 }}
+            transition={{ duration: 0.45, ease: [0.32, 0.72, 0, 1] }}
+            className="overflow-hidden bg-white md:hidden"
           >
-            <ul>
-              {[...links,{ label: 'Contact', href: '/contact' }].map((l, i) => {
-                const active = pathname === l.href;
-                return (
-                  <motion.li
-                    key={l.href}
-                    initial={{ opacity: 0, x: -10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.04 * i + 0.05, duration: 0.3 }}
-                  >
-                    <Link
-                      href={l.href}
-                      className={`flex items-center justify-between rounded-[18px] px-4 py-4 text-[1.35rem] font-semibold tracking-tight ${
-                        active ? 'bg-white/10 text-white' : 'text-white/70'
-                      }`}
-                    >
-                      {l.label}                    </Link>
-                  </motion.li>
-                );
-              })}
+            <ul className="px-10 pt-6">
+              {[...links, { label: 'Contact', href: '/contact' }].map((l, i) => (
+                <motion.li
+                  key={l.href}
+                  initial={{ opacity: 0, y: -8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ delay: 0.06 + 0.035 * i, duration: 0.4, ease: [0.32, 0.72, 0, 1] }}
+                >
+                  <Link href={l.href} className="block py-2.5 text-[28px] font-semibold tracking-[-0.02em] text-ink">
+                    {l.label}
+                  </Link>
+                </motion.li>
+              ))}
             </ul>
           </motion.div>
         )}

@@ -100,8 +100,8 @@ ${osc('fx-hammer', -58, -12, 9, 80)}
 .jc-progress{transform-origin:left;animation:jc-progress ${CYCLE}s ease-in-out infinite}
 @keyframes jc-bar{0%,${WORK_END}%{background:#FC7508}${WORK_END + 3}%,100%{background:#1E8E4E}}
 .jc-bar{animation:jc-bar ${CYCLE}s linear infinite}
-@keyframes jc-work{0%,${WORK_END}%{opacity:1}${WORK_END + 3}%,100%{opacity:0}}
-@keyframes jc-done{0%,${WORK_END}%{opacity:0}${WORK_END + 3}%,100%{opacity:1}}
+@keyframes jc-work{0%,${WORK_END}%{opacity:1}${WORK_END + 2}%,100%{opacity:0}}
+@keyframes jc-done{0%,${WORK_END + 2}%{opacity:0}${WORK_END + 4}%,100%{opacity:1}}
 .jc-work{animation:jc-work ${CYCLE}s linear infinite}.jc-done{animation:jc-done ${CYCLE}s linear infinite}
 `;
 

@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import { Plus_Jakarta_Sans } from 'next/font/google';
+import { Inter } from 'next/font/google';
 import './globals.css';
 
-// One family for the whole site: headings use the heavier weights, body the regular.
-const sans = Plus_Jakarta_Sans({
+// SF Pro on Apple devices (system font); Inter everywhere else, which is close to it.
+const sans = Inter({
   subsets: ['latin'],
   variable: '--font-sans',
   weight: ['400', '500', '600', '700'],
@@ -11,14 +11,14 @@ const sans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'RoundU — The Circle of Convenience | Home Services On Demand',
-  description: 'Book verified home service providers in under 15 minutes. Electricians, plumbers, cleaners, mechanics and 5+ more services at your doorstep. Join the waitlist.',
+  title: 'RoundU. Trusted hands at your door.',
+  description: 'Book verified home service providers, fast. Electricians, plumbers, cleaners, mechanics and 5+ more services at your doorstep. Join the waitlist.',
   keywords: ['home services', 'on demand', 'electrician', 'plumber', 'india', 'handyman', 'booking app'],
   authors: [{ name: 'RoundU' }],
   metadataBase: new URL('https://roundu.in'),
   openGraph: {
-    title: 'RoundU — The Circle of Convenience',
-    description: 'Book verified home services in under 15 minutes. Join the waitlist.',
+    title: 'RoundU. Trusted hands at your door.',
+    description: 'Book verified home services, fast. Join the waitlist.',
     url: 'https://roundu.in',
     siteName: 'RoundU',
     locale: 'en_IN',

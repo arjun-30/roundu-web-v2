@@ -9,7 +9,7 @@ interface RevealProps {
   as?: 'div' | 'li' | 'section';
 }
 
-// Quiet fade-up on first view. No bounce, no scale — content just settles in.
+// Quiet fade-up on first view. No bounce, no scale, content just settles in.
 export default function Reveal({ children, delay = 0, className, as = 'div' }: RevealProps) {
   const reduce = useReducedMotion();
   const Tag = motion[as];

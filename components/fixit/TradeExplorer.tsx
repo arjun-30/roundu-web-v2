@@ -65,7 +65,7 @@ export function ScenePanel({ index }: { index: number }) {
             >
               <div className="relative aspect-[6/5] overflow-hidden bg-[#EDE7DD]">
                 <TradeScene3D trade={t.key} />
-                <span className="pointer-events-none absolute left-4 top-4 flex items-center gap-2 rounded-full bg-white/90 px-3 py-1.5 text-xs font-medium text-ink backdrop-blur">
+                <span className="pointer-events-none absolute left-4 top-4 flex items-center gap-2 rounded-lg bg-white/90 px-3 py-1.5 text-xs font-medium text-ink backdrop-blur">
                   <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-60" />
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-success" />
@@ -74,10 +74,10 @@ export function ScenePanel({ index }: { index: number }) {
                 </span>
                 {t.issue && (
                   <span key={t.key} className="pointer-events-none absolute right-4 top-4 grid text-xs font-medium">
-                    <span className="jc-work col-start-1 row-start-1 flex items-center gap-1.5 rounded-full bg-danger-soft px-3 py-1.5 text-danger-ink">
+                    <span className="jc-work col-start-1 row-start-1 flex items-center gap-1.5 rounded-lg bg-danger-soft px-3 py-1.5 text-danger-ink">
                       <span className="h-1.5 w-1.5 rounded-full bg-danger" /> {t.issue}
                     </span>
-                    <span className="jc-done col-start-1 row-start-1 flex items-center gap-1.5 rounded-full bg-success-soft px-3 py-1.5 text-success-ink">
+                    <span className="jc-done col-start-1 row-start-1 flex items-center gap-1.5 rounded-lg bg-success-soft px-3 py-1.5 text-success-ink">
                       <span className="h-1.5 w-1.5 rounded-full bg-success" /> Fixed
                     </span>
                   </span>
@@ -90,36 +90,39 @@ export function ScenePanel({ index }: { index: number }) {
         {/* Live job card */}
         <motion.div
           style={{ x: chipX, y: chipY, translateZ: 40 }}
-          className="absolute -bottom-6 left-5 right-5 sm:left-auto sm:right-[-18px] sm:w-[280px] rounded-[14px] bg-white p-4 shadow-[0_24px_50px_-24px_rgba(14,27,44,0.45)] ring-1 ring-line"
+          className="absolute -bottom-6 left-5 right-5 sm:left-auto sm:right-[-18px] sm:w-[340px] rounded-[14px] bg-white p-4 shadow-[0_24px_50px_-24px_rgba(14,27,44,0.45)] ring-1 ring-line"
         >
-          <AnimatePresence mode="wait" initial={false}>
-            <motion.div
-              key={t.key}
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.25 }}
-              className="flex items-center gap-3"
-            >
-              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-navy-700 font-serif text-paper">
-                {t.pro[0]}
-              </span>
-              <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-medium text-ink">
-                  {t.pro} · {t.name}
-                </p>
-                <p className="truncate text-xs text-muted">{t.job}</p>
-              </div>
-              <span className="relative grid text-xs">
-                <span className="jc-work tabular col-start-1 row-start-1 flex items-center gap-1.5 rounded-full bg-sand px-2.5 py-1 text-ink">
-                  <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-700" /> {t.time}
+          <div className="flex items-center gap-3">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div
+                key={t.key}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.25 }}
+                className="flex min-w-0 flex-1 items-center gap-3"
+              >
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-navy-700 font-serif text-paper">
+                  {t.pro[0]}
                 </span>
-                <span className="jc-done col-start-1 row-start-1 rounded-full bg-success-soft px-2.5 py-1 text-center text-success-ink">
-                  Done ✓
-                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="truncate text-sm font-medium text-ink">
+                    {t.pro} · {t.name}
+                  </p>
+                  <p className="truncate text-xs text-muted">{t.job}</p>
+                </div>
+              </motion.div>
+            </AnimatePresence>
+            {/* status sits outside the fade so it restarts with the bar and badge */}
+            <span key={t.key} className="relative grid shrink-0 text-xs">
+              <span className="jc-work tabular col-start-1 row-start-1 flex items-center gap-1.5 rounded-lg bg-sand px-2.5 py-1 text-ink">
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-700" /> {t.time}
               </span>
-            </motion.div>
-          </AnimatePresence>
+              <span className="jc-done col-start-1 row-start-1 rounded-lg bg-success-soft px-2.5 py-1 text-center text-success-ink">
+                Done
+              </span>
+            </span>
+          </div>
           {/* live progress, restarted with each trade so it lines up with the scene */}
           <div className="mt-3 h-[3px] overflow-hidden rounded-full bg-line">
             <div key={t.key} className="jc-progress jc-bar h-full rounded-full" />

@@ -4,7 +4,7 @@ import { Wordmark } from './Nav';
 const socials = [
   { label: 'Instagram', href: 'https://instagram.com/roundu.in' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/roundu-in-4b4140402/?skipRedirect=true' },
-  { label: 'X / Twitter', href: 'https://twitter.com/roundu_in' },
+  { label: 'X', href: 'https://twitter.com/roundu_in' },
   { label: 'Facebook', href: 'https://facebook.com/roundu.in' },
   { label: 'YouTube', href: 'https://youtube.com/@roundu' },
 ];
@@ -32,30 +32,28 @@ const columns = [
 ];
 
 export default function Footer() {
+  // Apple-style footer: light grey, small type, columns, one hairline.
   return (
-    <footer className="bg-jet text-paper/70">
-      <div className="mx-auto max-w-[1280px] px-6 lg:px-10 pt-20 pb-10">
-        <div className="grid lg:grid-cols-12 gap-14">
-          <div className="lg:col-span-5">
-            <Link href="/" aria-label="RoundU home" className="text-paper">
-              <Wordmark tone="light" className="text-5xl" />
+    <footer className="bg-paper text-[12px] text-muted">
+      <div className="mx-auto max-w-[1080px] px-6 pb-8 pt-12">
+        <div className="flex flex-col gap-10 border-b border-line pb-10 sm:flex-row sm:justify-between">
+          <div className="max-w-[260px]">
+            <Link href="/" aria-label="RoundU home">
+              <Wordmark className="text-[1.3rem]" />
             </Link>
-            <p className="mt-6 max-w-sm leading-relaxed">
-              Verified home services, at your door in minutes.
-            </p>
-            <a href="mailto:admin@roundu.in" className="link-underline mt-6 inline-block text-paper">
+            <p className="mt-4 leading-[1.5]">Verified home services, at your door in minutes.</p>
+            <a href="mailto:admin@roundu.in" className="mt-2 inline-block text-ink hover:underline">
               admin@roundu.in
             </a>
           </div>
-
-          <div className="lg:col-span-6 lg:col-start-7 grid grid-cols-2 sm:grid-cols-3 gap-10">
+          <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 sm:gap-16">
             {columns.map((col) => (
               <div key={col.title}>
-                <h4 className="text-xs tracking-[0.14em] uppercase text-paper/45 mb-5">{col.title}</h4>
-                <ul className="space-y-3 text-sm">
+                <h4 className="mb-3 font-semibold text-ink">{col.title}</h4>
+                <ul className="space-y-2.5">
                   {col.links.map((l) => (
                     <li key={l.href}>
-                      <Link href={l.href} className="link-underline hover:text-paper">
+                      <Link href={l.href} className="hover:text-ink hover:underline">
                         {l.label}
                       </Link>
                     </li>
@@ -64,11 +62,11 @@ export default function Footer() {
               </div>
             ))}
             <div>
-              <h4 className="text-xs tracking-[0.14em] uppercase text-paper/45 mb-5">Follow</h4>
-              <ul className="space-y-3 text-sm">
+              <h4 className="mb-3 font-semibold text-ink">Follow</h4>
+              <ul className="space-y-2.5">
                 {socials.map((s) => (
                   <li key={s.href}>
-                    <a href={s.href} target="_blank" rel="noopener noreferrer" className="link-underline hover:text-paper">
+                    <a href={s.href} target="_blank" rel="noopener noreferrer" className="hover:text-ink hover:underline">
                       {s.label}
                     </a>
                   </li>
@@ -77,9 +75,8 @@ export default function Footer() {
             </div>
           </div>
         </div>
-
-        <div className="mt-20 pt-8 border-t border-paper/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-paper/45">
-          <p>© {new Date().getFullYear()} RoundU Technologies Private Limited</p>
+        <div className="flex flex-col justify-between gap-2 pt-6 sm:flex-row">
+          <p>Copyright © {new Date().getFullYear()} RoundU Technologies Private Limited. All rights reserved.</p>
           <p>Made in Vellore, Tamil Nadu</p>
         </div>
       </div>

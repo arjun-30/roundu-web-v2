@@ -2,7 +2,7 @@ import LegalPage from '@/components/LegalPage';
 
 export const metadata = {
     title: 'Terms of Service · RoundU',
-    description: 'RoundU Terms of Service — the rules and guidelines for using our platform.',
+    description: 'RoundU Terms of Service: the rules and guidelines for using our platform.',
 };
 
 export default function TermsPage() {
@@ -38,7 +38,7 @@ export default function TermsPage() {
 
             <h2>4. Service Bookings</h2>
             <p>
-                RoundU is a marketplace platform — we do not provide services directly.
+                RoundU is a marketplace platform. We do not provide services directly.
                 All services are performed by independent providers who set their own
                 prices and schedules. Once a provider accepts your booking, a contract is
                 formed between you and the provider, with RoundU acting as the facilitator.
@@ -95,8 +95,8 @@ export default function TermsPage() {
 
             <h2>8. Intellectual Property</h2>
             <p>
-                All content on the Platform — including the RoundU name, logo, design,
-                and software — is the property of RoundU Technologies Private Limited and
+                All content on the Platform, including the RoundU name, logo, design,
+                and software, is the property of RoundU Technologies Private Limited and
                 protected by Indian and international copyright laws.
             </p>
 

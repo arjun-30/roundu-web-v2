@@ -100,7 +100,7 @@ function Phone({ progress, step, scale }: { progress: MotionValue<number>; step:
             animate={{ opacity: 1, scale: 1, filter: 'blur(0px)', z: c.depth }}
             exit={{ opacity: 0, scale: 0.85, filter: 'blur(6px)' }}
             transition={{ type: 'spring', stiffness: 260, damping: 22, delay: 0.08 * i }}
-            className={`absolute ${c.pos} hidden sm:flex items-center gap-2.5 whitespace-nowrap rounded-full bg-white/95 px-4 py-2.5 text-sm text-ink shadow-[0_18px_40px_-18px_rgba(14,27,44,0.5)] ring-1 ring-line backdrop-blur`}
+            className={`absolute ${c.pos} hidden sm:flex items-center gap-2.5 whitespace-nowrap rounded-xl bg-white/95 px-4 py-2.5 text-sm text-ink shadow-[0_18px_40px_-18px_rgba(14,27,44,0.5)] ring-1 ring-line backdrop-blur`}
           >
             <c.icon
               className={`h-4 w-4 ${c.tone === 'danger' ? 'text-danger' : c.tone === 'success' ? 'text-success' : 'text-amber-700'}`}

@@ -206,7 +206,7 @@ export default function Waitlist() {
                         type="text"
                         value={services}
                         onChange={(e) => setServices(e.target.value)}
-                        placeholder="Plumbing, electrical, car detailing…"
+                        placeholder="Plumbing, electrical, car detailing"
                         className="field"
                       />
                     </label>
@@ -222,7 +222,7 @@ export default function Waitlist() {
                 <button
                   type="submit"
                   disabled={status === 'loading' || !email || !name || !phone || !city}
-                  className="btn-primary mt-10 w-full h-[54px] text-[0.95rem] disabled:opacity-40 disabled:cursor-not-allowed"
+                  className="btn-green inline-flex items-center justify-center gap-3 rounded-[14px] font-medium mt-10 w-full h-[54px] text-[0.95rem] disabled:opacity-40 disabled:cursor-not-allowed"
                 >
                   {status === 'loading' ? (
                     <>

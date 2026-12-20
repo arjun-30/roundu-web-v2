@@ -36,7 +36,7 @@ export default function ServicesPage() {
             {more.map((m) => (
               <li
                 key={m}
-                className="rounded-full border border-line px-5 py-2.5 text-ink transition-colors duration-300 hover:border-navy-700 hover:bg-navy-700 hover:text-paper"
+                className="rounded-xl border border-line px-5 py-2.5 text-ink transition-colors duration-300 hover:border-navy-700 hover:bg-navy-700 hover:text-paper"
               >
                 {m}
               </li>

@@ -6,16 +6,16 @@ const config: Config = {
     extend: {
       colors: {
         // ── BRAND PALETTE ──
-        ink: '#030916',           // text — deep almost-black
+        ink: '#0B1526',           // text — deep almost-black
         jet: '#0B0B0D',           // black — nav, primary buttons, CTA, footer
         success: { DEFAULT: '#1E8E4E', soft: '#E6F4EA', ink: '#14663A' },  // verified / done / fixed
         danger: { DEFAULT: '#D92D20', soft: '#FDECEA', ink: '#A3241A' },   // problems / errors
         bg: '#EEF2F7',            // background — soft cool white
         // ── EDITORIAL SURFACES (marketing site) ──
-        paper: '#F6F3EE',         // warm off-white page
-        sand: '#EDE7DD',          // secondary surface
-        line: '#DCD4C7',          // hairline rules
-        muted: '#5B6472',         // secondary text on paper
+        paper: '#F5F5F7',         // light grey surface (Apple)
+        sand: '#E8E8ED',          // secondary surface
+        line: '#D2D2D7',          // hairline rules
+        muted: '#6E6E73',         // secondary text
         navy: {
           50: '#E7EBF1',
           100: '#C3CCDB',
@@ -44,9 +44,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ['var(--font-sans)', 'system-ui', 'sans-serif'],
-        serif: ['var(--font-sans)', 'system-ui', 'sans-serif'],
-        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
+        display: ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'var(--font-sans)', 'system-ui', 'sans-serif'],
+        serif: ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'var(--font-sans)', 'system-ui', 'sans-serif'],
+        sans: ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'var(--font-sans)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-jetbrains)', 'monospace'],
       },
       fontSize: {

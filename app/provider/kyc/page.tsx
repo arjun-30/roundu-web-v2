@@ -68,7 +68,7 @@ export default function KycScreen() {
 
   const allVerified = verified.aadhaar && verified.pan && verified.bank;
 
-  // ── Aadhaar Step 1: Send OTP ──
+  // Aadhaar Step 1: Send OTP
   const handleVerifyAadhaar = async () => {
     if (aadhaarNumber.replace(/\s/g, '').length !== 12) {
       setError('Enter a valid 12-digit Aadhaar number');
@@ -86,7 +86,7 @@ export default function KycScreen() {
     }
   };
 
-  // ── Aadhaar Step 2: Confirm OTP ──
+  // Aadhaar Step 2: Confirm OTP
   const handleConfirmAadhaarOtp = async () => {
     if (aadhaarOtp.length !== 6) {
       setError('Enter the 6-digit OTP sent to your Aadhaar-linked mobile');
@@ -106,7 +106,7 @@ export default function KycScreen() {
     }
   };
 
-  // ── PAN Verification ──
+  // PAN Verification
   const handleVerifyPan = async () => {
     const panRegex = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
     if (!panRegex.test(panNumber.toUpperCase())) {
@@ -127,7 +127,7 @@ export default function KycScreen() {
     }
   };
 
-  // ── Bank Verification ──
+  // Bank Verification
   const handleVerifyBank = async () => {
     if (!accountNumber || accountNumber.length < 9) {
       setError('Enter a valid account number');
@@ -153,7 +153,7 @@ export default function KycScreen() {
     }
   };
 
-  // ── Format Aadhaar with spaces ──
+  // Format Aadhaar with spaces
   const formatAadhaar = (text: string) => {
     const digits = text.replace(/\D/g, '').slice(0, 12);
     const parts = digits.match(/.{1,4}/g);
@@ -224,7 +224,7 @@ export default function KycScreen() {
         </div>
 
         {/* Trust badge */}
-        <div className="flex items-center justify-center gap-1.5 mb-5 py-2 px-4 bg-[#ECFDF5] border border-[#A7F3D0] rounded-full mx-auto w-max shadow-sm">
+        <div className="flex items-center justify-center gap-1.5 mb-5 py-2 px-4 bg-[#ECFDF5] border border-[#A7F3D0] rounded-xl mx-auto w-max shadow-sm">
           <Lock size={14} color={colors.success} />
           <span className="text-xs font-semibold text-[#059669]">
             Secured by DigiLocker · Government of India
@@ -512,7 +512,7 @@ export default function KycScreen() {
   );
 }
 
-// ── Small Components ──
+// Small Components
 
 function StepIndicator({
   icon,

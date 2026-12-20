@@ -10,14 +10,14 @@ export default function RefundPage() {
         <LegalPage title="Refund Policy" updated="April 2026">
             <p>
                 We believe in fair, transparent refunds for everyone. Our policy is
-                inspired by IRCTC's time-based slabs — the earlier you cancel, the more
+                inspired by IRCTC's time-based slabs: the earlier you cancel, the more
                 you get back.
             </p>
 
             <h2>Customer Cancellation</h2>
             <p>If you cancel a booking, you'll receive a refund based on how much time is left before the scheduled service:</p>
             <ul>
-                <li><strong>More than 48 hours before:</strong> 100% refund — full amount returned to original payment method</li>
+                <li><strong>More than 48 hours before:</strong> 100% refund, full amount returned to original payment method</li>
                 <li><strong>24-48 hours before:</strong> 75% refund</li>
                 <li><strong>12-24 hours before:</strong> 50% refund</li>
                 <li><strong>6-12 hours before:</strong> 25% refund</li>
@@ -80,7 +80,7 @@ export default function RefundPage() {
             <h2>How to Request a Refund</h2>
             <ol style={{ listStyleType: 'decimal', paddingLeft: '1.5rem', marginBottom: '1rem' }}>
                 <li>Open the RoundU app</li>
-                <li>Go to <strong>My Bookings</strong> → select the booking</li>
+                <li>Go to <strong>My Bookings</strong> and select the booking</li>
                 <li>Tap <strong>Cancel</strong> or <strong>Report an issue</strong></li>
                 <li>Follow the on-screen instructions</li>
             </ol>
