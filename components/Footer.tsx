@@ -78,7 +78,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-col justify-between gap-2 pt-6 sm:flex-row">
           <p>Copyright © {new Date().getFullYear()} RoundU Technologies Private Limited. All rights reserved.</p>
-          <p>Made in Vellore, Tamil Nadu</p>
+          <p>Made in Chennai, Tamil Nadu</p>
           <p>
             Developed by{" "}
             <a href="https://techarnik.com" target="_blank" rel="noopener noreferrer" className="hover:text-ink hover:underline">
